@@ -1,0 +1,10 @@
+{
+  "name": "MVJ Jewellers",
+  "short_name": "MVJ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf9fc",
+  "theme_color": "#28182d",
+  "description": "MVJ Jewellers customer and booking app"
+}
