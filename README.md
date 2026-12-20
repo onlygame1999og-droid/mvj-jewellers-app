@@ -1,1 +1,0 @@
-# mvj-jewellers-app
